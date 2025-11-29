@@ -1,0 +1,30 @@
+{
+  "name": "binks-waste-to-token",
+  "version": "1.0.0",
+  "description": "Smart contract + Vite React frontend for waste-to-token rewards system",
+  "main": "hardhat.config.js",
+  "scripts": {
+    "node": "hardhat node",
+    "deploy": "hardhat run scripts/deploy.js --network localhost",
+    "deploy:base": "hardhat run scripts/deploy-base.js --network baseSepolia",
+    "deploy:kaia": "hardhat run scripts/deploy-kaia.js --network kaiaKairos",
+    "test": "hardhat test",
+    "frontend": "cd frontend && npm run dev",
+    "frontend:build": "cd frontend && npm run build"
+  },
+  "keywords": [
+    "binks",
+    "token",
+    "waste",
+    "rewards",
+    "solidity"
+  ],
+  "author": "Hackathon Team",
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "@openzeppelin/contracts": "^5.0.2",
+    "dotenv": "^16.4.5",
+    "hardhat": "^2.27.1"
+  }
+}

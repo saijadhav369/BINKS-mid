@@ -1,0 +1,26 @@
+.wallet-connect-container {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+/* Override RainbowKit button styling */
+:global(.rainbowkit-button) {
+  background-color: var(--primary-bg) !important;
+  border: 2px solid var(--border-color) !important;
+  color: var(--primary-text) !important;
+  border-radius: 4px !important;
+  font-family: var(--font-family) !important;
+  font-weight: bold !important;
+  text-transform: uppercase !important;
+  letter-spacing: 1px !important;
+  font-size: 12px !important;
+  padding: 10px 20px !important;
+  transition: all 0.3s ease !important;
+}
+
+:global(.rainbowkit-button:hover) {
+  background-color: var(--primary-text) !important;
+  color: var(--primary-bg) !important;
+  box-shadow: 0 0 15px rgba(57, 255, 20, 0.5) !important;
+}
